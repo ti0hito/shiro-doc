@@ -1386,7 +1386,7 @@ Quando um membro entra no servidor ou interage com a Shiro, ela confere o plano 
   premium: `
 # Shiro VIP & Economia
 
-Evolua sua experiência na Shiro e apoie o desenvolvimento do projeto com nossos planos de assinatura e pacotes de moedas.
+Evolua sua experiência na Shiro e apoie o desenvolvimento do projeto com nossos planos de assinatura VIP.
 
 A Shiro oferece um ecossistema de benefícios que afeta tanto o seu perfil global quanto os servidores que você gerencia ou frequenta.
 
@@ -1410,16 +1410,14 @@ Compare os benefícios de cada plano e escolha o que melhor se encaixa no seu es
 
 ---
 
-## Pacotes de Moedas (Coins)
+## Como Obter Moedas (Coins)
 
-Se você não deseja uma assinatura mensal, mas precisa de moedas agora para comprar aquele cargo exclusivo na loja do seu servidor favorito, você pode adquirir **Pacotes de Moedas** avulsos.
+A Shiro **não vende pacotes avulsos de moedas**. Todas as moedas virtuais são obtidas exclusivamente por engajamento (mensagens, tempo em call, streak diário e votos no Top.gg) ou pelo bônus mensal incluso na sua assinatura VIP.
 
-[![Care Package](https://cdn.shardcloud.app/906a6e21-320c-4230-b796-04c5aa0caa40/doc/care_package.png)](https://shiro.nekomura.com.br/vip)
-
-As moedas adquiridas são adicionadas à sua **Carteira Global (Wallet)** e podem ser enviadas para qualquer servidor que utilize o sistema de economia da Shiro.
+As moedas globais ficam na sua **Carteira Global (Wallet)** e podem ser enviadas para qualquer servidor que utilize o sistema de economia da Shiro.
 
 <Callout variant="info">
-  Para assinar ou comprar moedas, acesse a aba **Shiro VIP** no menu principal da Dashboard. Todos os pagamentos são processados de forma segura e os benefícios são ativados instantaneamente!
+  Para assinar ou gerenciar seu plano VIP (incluindo cancelamento programado ou abdicação voluntária imediata), acesse a aba **Shiro VIP** ou a aba **VIP** no seu Perfil na Dashboard.
 </Callout>
 `,
 
