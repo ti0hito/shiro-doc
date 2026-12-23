@@ -47,7 +47,7 @@ A Shiro cobre todos os eventos suportados pela API do Discord divididos em categ
 
 ## Configuração Passo a Passo
 
-1. Acesse **[shirobot.xyz/dashboard](https://shirobot.xyz/dashboard)** e selecione o seu servidor.
+1. Acesse **[shiro.nekomura.com.br/dashboard](https://shiro.nekomura.com.br/dashboard)** e selecione o seu servidor.
 2. Na barra lateral, na seção de **Moderação**, clique em **Logs & Auditoria** (ou use \`/configurar logs\` no Discord).
 3. Ative o interruptor geral do módulo de auditoria.
 4. Para cada evento que desejar registrar:
@@ -64,13 +64,13 @@ A **Shiro** é uma bot multifuncional para Discord focada em comunidades de cria
   A Shiro foi desenhada para ser leve, poderosa, completa e focada na experiência do usuário.
 </Callout>
 
-[![Shiro Preview](https://cdn.shardcloud.app/906a6e21-320c-4230-b796-04c5aa0caa40/docs/home_update.png)](https://shirobot.xyz)
+[![Shiro Preview](https://cdn.shardcloud.app/906a6e21-320c-4230-b796-04c5aa0caa40/docs/home_update.png)](https://shiro.nekomura.com.br)
 
 ## Como navegar nesta documentação
 Use a barra lateral à esquerda para navegar entre as seções.
 
 1.  **Comandos do Bot** — Tudo que você pode fazer via slash commands no Discord.
-2.  **Dashboard** — Guia completo do painel de controle web em [shirobot.xyz](https://shirobot.xyz).
+2.  **Dashboard** — Guia completo do painel de controle web em [shiro.nekomura.com.br](https://shiro.nekomura.com.br).
 
 <Callout variant="info" title="Busca Rápida">
   Pressione <kbd className="bg-muted px-1 rounded text-xs">Ctrl+K</kbd> em qualquer página para abrir a busca global.
@@ -106,7 +106,7 @@ Para que a Shiro consiga gerenciar cargos (como dar cargos de verificação ou r
 ## Passo 3: Configuração Inicial
 Após adicionar o bot, você pode começar a configurar as funcionalidades principais:
 
-*   **Via Dashboard (Recomendado):** Acesse [shirobot.xyz/dashboard](https://shirobot.xyz/dashboard), faça login e selecione seu servidor.
+*   **Via Dashboard (Recomendado):** Acesse [shiro.nekomura.com.br/dashboard](https://shiro.nekomura.com.br/dashboard), faça login e selecione seu servidor.
 *   **Via Comandos:** Use o comando \`/configurar geral\` para receber o atalho direto para a configuração do seu servidor na Dashboard.
 
 ## Próximos Passos
@@ -123,7 +123,7 @@ Agora que a Shiro está no seu servidor, que tal configurar os módulos principa
 Gerencie seu servidor com precisão e configure as regras do bot.
 
 <Callout variant="tip">
-  **Dica:** Quase todas as configurações de moderação, como verificações, apelações de ban, blacklist, Anti-Selfbot e logs, podem ser ajustadas visualmente pela nossa [Dashboard](https://shirobot.xyz/dashboard).
+  **Dica:** Quase todas as configurações de moderação, como verificações, apelações de ban, blacklist, Anti-Selfbot e logs, podem ser ajustadas visualmente pela nossa [Dashboard](https://shiro.nekomura.com.br/dashboard).
 </Callout>
 
 <Callout variant="warning">
@@ -491,7 +491,7 @@ Sistema de economia dinâmica e recompensas.
 Sistema de triagem e curadoria para comunidades de criadores e talentos.
 
 <Callout variant="tip">
-  **Dica:** Toda a gestão das solicitações (aprovação/rejeição) é feita de forma muito mais prática pela nossa [Dashboard](https://shirobot.xyz/dashboard) no menu **Verificações**.
+  **Dica:** Toda a gestão das solicitações (aprovação/rejeição) é feita de forma muito mais prática pela nossa [Dashboard](https://shiro.nekomura.com.br/dashboard) no menu **Verificações**.
 </Callout>
 
 ## Solicitar Verificação
@@ -704,7 +704,7 @@ Canivete suíço completo para edição, compressão, remoção de metadados e c
   'como-acessar': `
 # Navegação e Menu Principal
 
-A [Dashboard da Shiro](https://shirobot.xyz/dashboard) é o seu painel de controle central. Para acessar, basta fazer login com sua conta do Discord.
+A [Dashboard da Shiro](https://shiro.nekomura.com.br/dashboard) é o seu painel de controle central. Para acessar, basta fazer login com sua conta do Discord.
 
 ![Exemplo da Dashboard](https://cdn.shardcloud.app/906a6e21-320c-4230-b796-04c5aa0caa40/docs/how_to_acess_update.png)
 ![Exemplo da Dashboard](https://cdn.shardcloud.app/906a6e21-320c-4230-b796-04c5aa0caa40/docs/how_to_acess_update2.png)
@@ -771,7 +771,7 @@ O Perfil do Usuário é a sua área pessoal (global) dentro da Shiro. Ele não e
 
 Você pode acessá-lo clicando no seu avatar/nome de usuário no menu lateral ou através do cabeçalho principal da Dashboard.
 
-[![Perfil do Usuário](https://cdn.shardcloud.app/906a6e21-320c-4230-b796-04c5aa0caa40/doc/profile.png)](https://shirobot.xyz/perfil)
+[![Perfil do Usuário](https://cdn.shardcloud.app/906a6e21-320c-4230-b796-04c5aa0caa40/doc/profile.png)](https://shiro.nekomura.com.br/perfil)
 
 ## O que você pode fazer no Perfil?
 *   **Identidade Visual:** Exiba suas insígnias (Badges), conquistas e redes sociais em um cartão dinâmico exclusivo. *(Em Breve)*
@@ -1390,13 +1390,13 @@ Evolua sua experiência na Shiro e apoie o desenvolvimento do projeto com nossos
 
 A Shiro oferece um ecossistema de benefícios que afeta tanto o seu perfil global quanto os servidores que você gerencia ou frequenta.
 
-[![Vip Overview](https://cdn.shardcloud.app/906a6e21-320c-4230-b796-04c5aa0caa40/doc/vip_overview.png)](https://shirobot.xyz/vip)
+[![Vip Overview](https://cdn.shardcloud.app/906a6e21-320c-4230-b796-04c5aa0caa40/doc/vip_overview.png)](https://shiro.nekomura.com.br/vip)
 
 ## Tiers de Assinatura (VIP)
 
 Temos três níveis de assinatura, **Bronze**, **Silver** e **Gold**, cada um com foco em diferentes necessidades. Assinantes antigos dos planos Espresso, Cappuccino e Macchiato foram migrados automaticamente para Bronze, Silver e Gold.
 
-[![VIP Tiers](https://cdn.shardcloud.app/906a6e21-320c-4230-b796-04c5aa0caa40/doc/vip_tiers.png)](https://shirobot.xyz/vip)
+[![VIP Tiers](https://cdn.shardcloud.app/906a6e21-320c-4230-b796-04c5aa0caa40/doc/vip_tiers.png)](https://shiro.nekomura.com.br/vip)
 
 ---
 
@@ -1404,9 +1404,9 @@ Temos três níveis de assinatura, **Bronze**, **Silver** e **Gold**, cada um co
 
 Compare os benefícios de cada plano e escolha o que melhor se encaixa no seu estilo:
 
-[![Vantagens XP](https://cdn.shardcloud.app/906a6e21-320c-4230-b796-04c5aa0caa40/doc/advantages_xp.png)](https://shirobot.xyz/vip)
-[![Vantagens Limits](https://cdn.shardcloud.app/906a6e21-320c-4230-b796-04c5aa0caa40/doc/advantages_limits.png)](https://shirobot.xyz/vip)
-[![Vantagens Benefits](https://cdn.shardcloud.app/906a6e21-320c-4230-b796-04c5aa0caa40/doc/advantages_benefits.png)](https://shirobot.xyz/vip)
+[![Vantagens XP](https://cdn.shardcloud.app/906a6e21-320c-4230-b796-04c5aa0caa40/doc/advantages_xp.png)](https://shiro.nekomura.com.br/vip)
+[![Vantagens Limits](https://cdn.shardcloud.app/906a6e21-320c-4230-b796-04c5aa0caa40/doc/advantages_limits.png)](https://shiro.nekomura.com.br/vip)
+[![Vantagens Benefits](https://cdn.shardcloud.app/906a6e21-320c-4230-b796-04c5aa0caa40/doc/advantages_benefits.png)](https://shiro.nekomura.com.br/vip)
 
 ---
 
@@ -1414,7 +1414,7 @@ Compare os benefícios de cada plano e escolha o que melhor se encaixa no seu es
 
 Se você não deseja uma assinatura mensal, mas precisa de moedas agora para comprar aquele cargo exclusivo na loja do seu servidor favorito, você pode adquirir **Pacotes de Moedas** avulsos.
 
-[![Care Package](https://cdn.shardcloud.app/906a6e21-320c-4230-b796-04c5aa0caa40/doc/care_package.png)](https://shirobot.xyz/vip)
+[![Care Package](https://cdn.shardcloud.app/906a6e21-320c-4230-b796-04c5aa0caa40/doc/care_package.png)](https://shiro.nekomura.com.br/vip)
 
 As moedas adquiridas são adicionadas à sua **Carteira Global (Wallet)** e podem ser enviadas para qualquer servidor que utilize o sistema de economia da Shiro.
 
@@ -1429,7 +1429,7 @@ As moedas adquiridas são adicionadas à sua **Carteira Global (Wallet)** e pode
 Monte mensagens do Discord com **Components V2** (containers, seções, galerias, botões e menus), veja a prévia em tempo real e envie por webhook. É grátis e não precisa de login.
 
 <Callout variant="tip">
-  Acesse pelo menu **⋯ > Builder de Mensagens** no topo do site, ou direto em [shirobot.xyz/builder](https://shirobot.xyz/builder).
+  Acesse pelo menu **⋯ > Builder de Mensagens** no topo do site, ou direto em [shiro.nekomura.com.br/builder](https://shiro.nekomura.com.br/builder).
 </Callout>
 
 ## Montando a mensagem

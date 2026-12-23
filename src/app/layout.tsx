@@ -4,7 +4,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: { default: "Shiro Docs", template: "%s · Shiro Docs" },
   description: "Documentação oficial da Shiro Bot — comandos, dashboard e mais.",
-  metadataBase: new URL("https://docs.shirobot.xyz"),
+  metadataBase: new URL("https://docs.nekomura.com.br"),
   openGraph: {
     images: ["/og.png"],
   },

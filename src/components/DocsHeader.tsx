@@ -78,7 +78,7 @@ export default function DocsHeader() {
         {/* Right links */}
         <div className="flex items-center gap-3 shrink-0">
           <a
-            href="https://discord.gg/39jZxY68mR"
+            href="https://discord.gg/bEKsKrzEHJ"
             target="_blank"
             rel="noopener noreferrer"
             className="hidden sm:flex items-center gap-1.5 text-[0.8125rem] text-[var(--muted-foreground)] hover:text-white transition-colors"
@@ -87,7 +87,7 @@ export default function DocsHeader() {
             Discord
           </a>
           <a
-            href="https://shirobot.xyz"
+            href="https://shiro.nekomura.com.br"
             target="_blank"
             rel="noopener noreferrer"
             className="text-[0.8125rem] px-3 py-1 rounded-md border border-[#5865f2]/40 text-[#5865f2] hover:bg-[#5865f2]/10 transition-colors font-medium"

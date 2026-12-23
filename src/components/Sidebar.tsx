@@ -90,12 +90,12 @@ export default function Sidebar() {
       {/* Bottom link */}
       <div className="px-4 pb-4 pt-2 border-t border-[var(--sidebar-border)] mt-2">
         <a
-          href="https://shirobot.xyz"
+          href="https://shiro.nekomura.com.br"
           target="_blank"
           rel="noopener noreferrer"
           className="flex items-center gap-2 text-[0.78rem] text-[var(--muted-foreground)] hover:text-white transition-colors"
         >
-          ← Voltar para shirobot.xyz
+          ← Voltar para shiro.nekomura.com.br
         </a>
       </div>
     </aside>

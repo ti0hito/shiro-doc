@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   const fullTitle = `${page.title} - Shiro Docs`;
   const fullDesc = page.description || "Documentação oficial da Shiro Bot.";
-  const ogImage = "https://docs.shirobot.xyz/og.png";
+  const ogImage = "https://docs.nekomura.com.br/og.png";
 
   return { 
     title: fullTitle, 
